@@ -50,7 +50,7 @@ I believe the most meaningful technology solutions balance business value, techn
 
 ## Let's Connect
 
-- [LinkedIn](https://www.linkedin.com/in/justinerasmussen)
+- [LinkedIn](https://www.linkedin.com/in/justine-rasmussen)
 - Based in Austin, Texas
 
 ---
